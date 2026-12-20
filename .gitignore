@@ -1,0 +1,45 @@
+# Local environment files and credentials
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+.conda/
+.venv/
+venv/
+env/
+.secrets/
+secrets/
+.aws/
+.kaggle/
+.huggingface/
+.ssh/
+.netrc
+_netrc
+.npmrc
+.pypirc
+credentials.json
+secrets.json
+client_secret*.json
+kaggle.json
+token.json
+tokens.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Local token files and screenshots
+*_token.txt
+*_token.png
+
+# Local datasets and audio recordings
+/data/
+*.[wW][aA][vV]
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+.pytest_cache/

@@ -1,0 +1,13 @@
+{
+  "training_config": "training/ctc_train.json",
+  "clips": 50,
+  "seed": 42,
+  "max_epochs": 30,
+  "gradient_accumulation": 1,
+  "encoder_lr": 0.00008,
+  "head_lr": 0.001,
+  "weight_decay": 0.0,
+  "warmup_fraction": 0.035,
+  "target_mean_ctc_loss": 0.05,
+  "memory_sample_seconds": 1.0
+}
